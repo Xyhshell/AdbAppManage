@@ -1,0 +1,7 @@
+__version__ = "1.0.0"
+APP_NAME = "AdbAppManage"
+APP_TITLE = "AdbAppManage Android 设备与应用管理"
+APP_DESCRIPTION = "Android 设备与应用管理工具"
+APP_AUTHOR = "Xyhshell"
+APP_COPYRIGHT = "Copyright © 2026 Xyhshell"
+APP_EXE = "AdbAppManage"

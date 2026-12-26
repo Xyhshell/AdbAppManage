@@ -1,0 +1,15 @@
+# 运行时数据
+/cache/
+/data/
+/config.json
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# PyInstaller 中间产物
+/build/
+*.spec
+
+# 打包产物
+/dist/
